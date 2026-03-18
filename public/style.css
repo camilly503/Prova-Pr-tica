@@ -1,0 +1,33 @@
+body {
+    font-family: Arial; 
+    margin: 0;
+    background: #0f172a;
+    color: white;
+}
+
+heard, footer {
+    text-align: center;
+    padding: 15px;
+    background: #1e293b;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.card {
+    background: #334155;
+    padding: 20px;
+    border-radius: 10px;
+    width: 150px;
+    text-align: center;
+    border: 2px solid transparent;
+}
+
+.alerta-critico {
+    background: #7f1d1d;
+    border: 2px solid red;
+}

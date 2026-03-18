@@ -1,0 +1,33 @@
+Document
+   │
+   └── html
+        │
+        ├── head
+        │    ├── meta
+        │    ├── title
+        │    └── link (style.css)
+        │
+        └── body
+             │
+             ├── header
+             │    └── h1
+             │
+             ├── main
+             │    └── section (.cards)
+             │         │
+             │         ├── div (#cpu .card)
+             │         │    ├── h2
+             │         │    └── p
+             │         │
+             │         ├── div (#ram .card)
+             │         │    ├── h2
+             │         │    └── p
+             │         │
+             │         └── div (#temp .card)
+             │              ├── h2
+             │              └── p
+             │
+             ├── footer
+             │    └── p
+             │
+             └── script (script.js)
